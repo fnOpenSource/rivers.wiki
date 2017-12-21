@@ -1,0 +1,42 @@
+<config>
+<dataflow alias="实例别名">
+	<configs> 
+		<TransParam>
+			<param>
+				<name>writeTo</name>
+				<value>存储位置</value>
+			</param>
+			<param>
+				<name>dataFrom</name>
+				<value>读取位置</value>
+			</param>
+			<param>
+				<name>splitBy</name>
+				<value>分隔符</value>
+			</param>
+			<param>
+				<name>handler</name>
+				<value>自定义处理器</value>
+			</param>
+			<param>
+				<name>fullCron</name>
+				<value>全量表达式</value>
+			</param>
+			<param>
+				<name>deltaCron</name>
+				<value>增量表达式</value>
+			</param>
+		</TransParam>
+		<sql keyColumn="主键" incrementField="增量扫描比较字段" keyColumnType="主键类型" handler="扫描处理器" seq="多表扫描分割">
+</sql>
+<pageSql>定义分页sql语句
+</pageSql>
+	</configs>
+</dataflow>
+<fields>
+定义写入字段的类型配置
+ </fields>
+<searchParams>
+定义搜索参数默认值
+</searchParams>
+</config> 
