@@ -1,6 +1,6 @@
 <config>
 
-<dataflow alias="实例别名">
+<dataflow alias="实例别名,多实例聚合查询">
 
 	<configs> 
 
