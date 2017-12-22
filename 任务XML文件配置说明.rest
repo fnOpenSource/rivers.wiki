@@ -26,17 +26,9 @@
 
 				<name>searcher</name>
 
-				<value>定义搜索数据位置</value>
+				<value>搜索数据位置(可选)</value>
 
-			</param>
-
-			<param>
-
-				<name>splitBy</name>
-
-				<value>分隔符</value>
-
-			</param>
+			</param> 
 
                         <param>
 
@@ -50,7 +42,7 @@
 
 				<name>dataFromhandler</name>
 
-				<value>定义dataFrom数据读取处理器</value>
+				<value>自定义dataFrom数据读取处理器</value>
 
 			</param>
 
@@ -58,7 +50,7 @@
 
 				<name>writeTohandler</name>
 
-				<value>定义writeTo数据写入处理器</value>
+				<value>自定义writeTo数据写入处理器</value>
 
 			</param>
 
@@ -66,7 +58,7 @@
 
 				<name>searcherhandler</name>
 
-				<value>定义searcher数据处理器</value>
+				<value>自定义searcher数据处理器</value>
 
 			</param>
 
@@ -74,7 +66,7 @@
 
 				<name>nextJob</name>
 
-				<value>定义关联job，结束后自动启动该job(例：instance1,instance2)/value>
+				<value>自定义关联job，结束后自动启动该job(例：instance1,instance2)/value>
 
 			</param>
 
@@ -113,7 +105,7 @@
 
 //定义写入字段的类型配置
 
-<field name="来源名称" handler="字段数据处理器" indexed="索引" stored="存储" indextype="类型" analyzer="分析" paramname="存储名称" paramtype="内置处理器" />
+<field name="来源名称" handler="自定义字段数据处理器" indexed="索引" stored="存储" indextype="类型" analyzer="分析" paramname="存储名称" paramtype="内置处理器" />
 
  </fields>
 
