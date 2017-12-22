@@ -9,6 +9,7 @@
 			<param>
 
 				<name>writeTo</name>
+
 				<value>存储位置</value>
 
 			</param>
@@ -16,6 +17,7 @@
 			<param>
 
 				<name>dataFrom</name>
+
 				<value>读取位置</value>
 
 			</param>
@@ -23,6 +25,7 @@
                          <param>
 
 				<name>searcher</name>
+
 				<value>定义搜索数据位置</value>
 
 			</param>
@@ -30,13 +33,23 @@
 			<param>
 
 				<name>splitBy</name>
+
 				<value>分隔符</value>
+
+			</param>
+
+                        <param>
+
+				<name>writeType</name>
+
+				<value>数据写入方式(full or increment)</value>
 
 			</param>
 
 			<param>
 
 				<name>dataFromhandler</name>
+
 				<value>定义dataFrom数据读取处理器</value>
 
 			</param>
@@ -44,6 +57,7 @@
                          <param>
 
 				<name>writeTohandler</name>
+
 				<value>定义writeTo数据写入处理器</value>
 
 			</param>
@@ -51,13 +65,23 @@
                          <param>
 
 				<name>searcherhandler</name>
+
 				<value>定义searcher数据处理器</value>
+
+			</param>
+
+                        <param>
+
+				<name>nextJob</name>
+
+				<value>定义关联job，结束后自动启动该job(例：instance1,instance2)/value>
 
 			</param>
 
 			<param>
 
 				<name>fullCron</name>
+
 				<value>全量表达式</value>
 
 			</param>
@@ -65,13 +89,14 @@
 			<param>
 
 				<name>deltaCron</name>
+
 				<value>增量表达式</value>
 
 			</param>
 
 		</TransParam>
 
-	<sql keyColumn="主键" incrementField="增量扫描比较字段" keyColumnType="主键类型" handler="定义job扫描处理器" seq="多表扫描分割">
+<sql keyColumn="主键" incrementField="增量扫描比较字段" keyColumnType="主键类型" handler="定义job扫描处理器" seq="多表扫描分割">
 
 </sql>
 
@@ -86,15 +111,27 @@
 
 <fields>
 
-定义写入字段的类型配置
+//定义写入字段的类型配置
+
+<field name="来源名称" handler="字段数据处理器" indexed="索引" stored="存储" indextype="类型" analyzer="分析" paramname="存储名称" paramtype="内置处理器" />
 
  </fields>
 
 
 <searchParams>
 
-定义搜索参数默认值
+//定义搜索参数默认值
 
+<param>
+		
+<fields>(存储字段）t1,...,tn</fields>
+		
+<name>定义查询字段</name>
+		
+<paramtype>传入类型限制</paramtype>
+	
+</param>
+	
 </searchParams>
 
 </config> 
