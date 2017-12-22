@@ -20,6 +20,13 @@
 
 			</param>
 
+                         <param>
+
+				<name>searcher</name>
+				<value>定义搜索数据位置</value>
+
+			</param>
+
 			<param>
 
 				<name>splitBy</name>
@@ -29,8 +36,22 @@
 
 			<param>
 
-				<name>handler</name>
-				<value>自定义处理器</value>
+				<name>dataFromhandler</name>
+				<value>定义dataFrom数据读取处理器</value>
+
+			</param>
+
+                         <param>
+
+				<name>writeTohandler</name>
+				<value>定义writeTo数据写入处理器</value>
+
+			</param>
+
+                         <param>
+
+				<name>searcherhandler</name>
+				<value>定义searcher数据处理器</value>
 
 			</param>
 
@@ -50,7 +71,7 @@
 
 		</TransParam>
 
-	<sql keyColumn="主键" incrementField="增量扫描比较字段" keyColumnType="主键类型" handler="扫描处理器" seq="多表扫描分割">
+	<sql keyColumn="主键" incrementField="增量扫描比较字段" keyColumnType="主键类型" handler="定义job扫描处理器" seq="多表扫描分割">
 
 </sql>
 
