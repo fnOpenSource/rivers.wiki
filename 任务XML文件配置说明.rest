@@ -16,6 +16,14 @@
 
 			<param>
 
+				<name>instanceName</name>
+
+				<value>实例名称（默认按任务建立对应实例）</value>
+
+			</param>
+
+			<param>
+
 				<name>dataFrom</name>
 
 				<value>读取位置</value>
@@ -105,7 +113,7 @@
 
 //定义写入字段的类型配置
 
-<field name="来源名称" handler="自定义字段数据处理器" indexed="索引" stored="存储" indextype="类型" analyzer="分析" paramname="存储名称" paramtype="内置处理器" />
+<field name="来源名称" handler="自定义字段数据处理器" routing="路由字段" indexed="索引" stored="存储" indextype="类型" analyzer="分析" paramname="存储名称" paramtype="内置处理器" />
 
  </fields>
 
