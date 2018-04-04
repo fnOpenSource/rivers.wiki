@@ -27,6 +27,9 @@ facet_ext=size:10,order:field desc
 
 facet参数个数  函数:返回名称:字段名
 size返回的分组数，start起始位置 order排序字段
+---------------------------------
+request_handler查询处理器参数
+request_handler=/select
 ============================http put api=================================
 code = encrypt(alias)
 keycolumn       数据主键字段
