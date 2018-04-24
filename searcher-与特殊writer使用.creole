@@ -1,0 +1,41 @@
+1 **Searcher Api**
+
+
+----
+
+
+ ** 固定字段 
+|参数字段|作用         |示例   |
+|fl     |需要返回的字段|id,name|
+ |count |返回条数|默认1|
+ |start |起始位置|默认0|
+ |order |排序| order=field_asc 或者 order=field_desc|
+ |showquery|调试模式，进行分数和语句解释|true/false|
+ 
+ ** 索引字段查询
+|示例|作用  |
+|field=value|完全匹配|
+|field=v1_v2|范围查询，必须数值且写入索引配置，表示查询field值为 大于v1 小于v2|
+
+ ** 特殊自定义查询
+|示例|作用  |
+|search_dsl|自定义查询语句，传入的为原生lucene查询语句|search_dsl=(field:value OR field2:value2)
+ 
+ ** 聚合查询
+facet与facet_ext特种参数  
+|参数字段|作用         |示例   |
+|facet |聚合参数，函数:返回名称:字段名|facet=sum:sum_fields_alias:field1,avg:avg_fields_alias:field2
+|facet_ext |聚合扩展参数，size 返回的分组数，start起始位置 order 聚合排序字段|facet_ext=size:10,order:field desc 
+ ** 特种参数
+|参数字段|作用         |示例   |
+|request_handler|查询处理器参数|request_handler=/select|
+----
+2 **http put api**
+ ** Http写接口使用
+|参数字段|作用         |示例   |
+|code|实例安全验证码|encrypt(alias)|
+|keycolumn|数据主键字段|id|
+|updatecolumn|数据增量更新字段|update_time|
+|instance  | 实例名称|product_info|
+|fn_is_update|若传入该字段，则为局部更新，不传整体更新| true/false|
+|seq|索引序列编号|任意字符,0,1...,n|
