@@ -1,4 +1,5 @@
-Welcome to the rivers wiki!
+## Welcome to the rivers wiki!
+----
 
 1 安装部署zookeeper用于存储job数据
 
@@ -11,3 +12,4 @@ Welcome to the rivers wiki!
 5 config.properties文件中instances配置实例，如test:1，test启动索引
 
 6 项目bulld出jar包，启动jar包 
+----
