@@ -46,3 +46,8 @@ facet与facet_ext特种参数
  ** Http delete查询删除接口使用
 |参数字段|作用         |示例   |
 |search_dsl|lucene原生自定义查询|参照searcher说明|
+ ** switch操作，进行索引a/b切换
+|参数字段|作用         |示例   |
+|instance|实例名称|product|
+|seq|序列编号|0,1,2...n|
+|storeid|存储id(可选,该值需要get_new_storeid等api辅助使用，参数不传系统将自动切换)|a,b...|
