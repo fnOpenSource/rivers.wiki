@@ -28,8 +28,8 @@ http_reader_max_idle_time=20000
 ```
 4 **Instance Config Store position** 
 ```xml
-zkhost=searchplatform08.idc1.fn:2288,searchplatform09.idc1.fn:2288,searchplatform10.idc1.fn:2288
-zkConfigPath=/searchplatform/config2.0
+zkhost=test.host1.fn:2181,test.host2.fn:2181,test.host3.fn:2181
+zkConfigPath=/searchplatform/config
 zkConnectionTimeout=50000
 ```
 
