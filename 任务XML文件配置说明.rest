@@ -95,6 +95,14 @@
 
 			</param>
 
+                       <param>
+
+				<name>splitCron</name>
+
+				<value>索引自动分裂cron，开发中。。。</value>
+
+			</param>
+
 		</TransParam>
 
 <sql keyColumn="主键" incrementField="增量扫描比较字段" keyColumnType="主键类型" handler="定义job扫描处理器" seq="多表扫描分割">
