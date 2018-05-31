@@ -1,10 +1,9 @@
-1 **Searcher Api**
-
-
+----
+1 ** River Searcher 搜索接口** 
 ----
 
 
- ** 固定字段 
+ ** 1) 查询通用字段 
 |参数字段|作用         |示例   |
 |fl     |需要返回的字段|id,name|
  |count |返回条数|默认1|
@@ -12,21 +11,21 @@
  |order |排序| order=field_asc 或者 order=field_desc|
  |showquery|调试模式，进行分数和语句解释|true/false|
  
- ** 索引字段查询
+ ** 2）索引内容字段查询
 |示例|作用  |
 |field=value|完全匹配|
 |field=v1_v2|范围查询，必须数值且写入索引配置，表示查询field值为 大于v1 小于v2|
 
- ** 特殊自定义查询
+ ** 3） 特殊自定义条件查询
 |示例|作用  |
 |search_dsl|自定义查询语句，传入的为原生lucene查询语句|search_dsl=(field:value OR field2:value2)
  
- ** 聚合查询
+ ** 4） 聚合查询
 facet与facet_ext特种参数  
 |参数字段|作用         |示例   |
 |facet |聚合参数，函数:返回名称:字段名|facet=sum:sum_fields_alias:field1,avg:avg_fields_alias:field2
 |facet_ext |聚合扩展参数，size 返回的分组数，start起始位置 order 聚合排序字段|facet_ext=size:10,order:field desc 
- ** 特种参数
+ ** 5）查询中的特种参数
 |参数字段|作用         |示例   |
 |request_handler|查询处理器参数|request_handler=/select|
 ----
