@@ -23,7 +23,7 @@
  ** 4） 聚合查询
 facet与facet_ext特种参数  
 |参数字段|作用         |示例   |
-|facet |聚合参数，函数:返回名称:字段名|facet=sum:sum_fields_alias:field1,avg:avg_fields_alias:field2
+|facet |聚合参数，函数:返回名称:字段名|facet=term:agg_field:fieldname,sum:sum_fields_alias:field1,avg:avg_fields_alias:field2
 |facet_ext |聚合扩展参数，size 返回的分组数，start起始位置 order 聚合排序字段|facet_ext=size:10,order:field desc 
  ** 5）查询中的特种参数
 |参数字段|作用         |示例   |
