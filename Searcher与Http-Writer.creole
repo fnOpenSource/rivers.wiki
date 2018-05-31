@@ -31,6 +31,8 @@ facet与facet_ext特种参数
 |request_handler|查询处理器参数|request_handler=/select|
 ----
 2 **http put api**
+----
+
  ** Http写接口使用
 |参数字段|作用         |示例   |
 |code|实例安全验证码|encrypt(alias)|
