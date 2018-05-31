@@ -30,10 +30,10 @@ facet与facet_ext特种参数
 |参数字段|作用         |示例   |
 |request_handler|查询处理器参数|request_handler=/select|
 ----
-2 **http put api**
+2 **River HTTP Read Data api**
 ----
 
- ** Http写接口使用
+ ** 1) Http更新接口 
 |参数字段|作用         |示例   |
 |code|实例安全验证码|encrypt(alias)|
 |keycolumn|数据主键字段|id|
@@ -44,19 +44,19 @@ facet与facet_ext特种参数
 |seq|索引序列编号|任意字符,0,1...,n|
 |ac|操作类型|add/get_new_storeid/switch/delete|
 
- ** Http add写接口使用
+ ** 2) Http add写接口 
 |参数字段|作用         |示例   |
 |code|实例安全验证码|encrypt(alias)|
 |instance  | 实例名称|product_info|
 |data|更新的数据|json数组，[{"id":"11"},{"id":"12"}]
 
- ** Http delete查询删除接口使用
+ ** 3) Http delete查询删除接口 
 |参数字段|作用         |示例   |
 |code|实例安全验证码|encrypt(alias)|
 |instance  | 实例名称|product_info|
 |search_dsl|lucene原生自定义查询|参照searcher说明|
 
- ** switch操作，进行索引a/b切换
+ ** 4) switch操作，进行索引a/b切换
 |参数字段|作用         |示例   |
 |code|实例安全验证码|encrypt(alias)|
 |instance|实例名称|product|
