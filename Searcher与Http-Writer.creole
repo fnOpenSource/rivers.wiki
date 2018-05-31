@@ -37,7 +37,8 @@ facet与facet_ext特种参数
 |keycolumn|数据主键字段|id|
 |updatecolumn|数据增量更新字段|update_time|
 |instance  | 实例名称|product_info|
-|fn_is_update|若传入该字段，则为局部更新，不传整体更新| true/false|
+|fn_is_update|若传入该字段且为true，则为局部更新，不传整体覆盖更新| true/false|
+|fn_is_monopoly|若传入该字段且为true，则资源独占同一个实例使用用一份资源处理事务，不传使用资源共享模式| true/false|
 |seq|索引序列编号|任意字符,0,1...,n|
 |ac|操作类型|add/get_new_storeid/switch/delete|
  ** Http add写接口使用
