@@ -8,7 +8,7 @@
 |fl     |需要返回的字段|id,name|
  |count |返回条数|默认1|
  |start |起始位置|默认0|
- |order |排序| order=field_asc 或者 order=field_desc|
+ |sort |排序| sort=field_asc 或者 sort=field_desc|
  |showquery|调试模式，进行分数和语句解释|true/false|
  
  ** 2）索引内容字段查询
