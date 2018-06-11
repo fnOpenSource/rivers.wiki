@@ -129,7 +129,7 @@ router="true/false(路由配置)"
 indexed="是否索引(true/false)" 
 stored="是否存储(true/false)" 
 indextype="数据类型" 
-analyzer="分词器" 
+analyzer="分词器，（无则填写NOT_ANALYZED）" 
 paramname="存储名称" 
 paramtype="数据转置处理器" />
 
