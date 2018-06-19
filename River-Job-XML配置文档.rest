@@ -1,8 +1,8 @@
 ```Xml
-<config>
+<config> 
 
 <dataflow alias="实例别名,多实例聚合查询">
-
+//定义管道参数 
 	<configs> 
 
 		<TransParam>
@@ -120,8 +120,7 @@
 
 <fields>
 
-//定义写入字段的类型配置
-
+//定义管道数据流参数 
 <field 
 name="来源名称" 
 handler="自定义字段数据处理器" 
@@ -130,28 +129,26 @@ indexed="是否索引(true/false)"
 stored="是否存储(true/false)" 
 indextype="数据类型" 
 analyzer="分词器，（无则填写NOT_ANALYZED）" 
-paramname="存储名称" 
-includeLower="是否包含下界(true/false)，用于范围查询字段"
-includeUpper="是否包含上界(true/false)，用于范围查询字段"
+paramname="存储名称"  
 paramtype="数据转置处理器" />
 
  </fields>
 
 
-<searchParams>
-
+<searchParams> 
 //定义搜索参数默认值
 
-<param>
-		
-<fields>(存储字段）t1,...,tn</fields>
-		
+<param> 
 <name>定义查询字段</name>
-		
+<includeLower>是否包含下界(true/false)，用于范围查询字段</includeLower>
+<includeUpper>是否包含上界(true/false)，用于范围查询字段</includeUpper>
 <paramtype>传入类型限制</paramtype>
-	
+<fields>(存储字段）paramname_1,...,paramname_n</fields> 
 </param>
 	
+<param>
+...
+</param>
 </searchParams>
 
 </config> 
