@@ -17,7 +17,7 @@
 |field=v1_v2|范围查询，必须数值且写入索引配置，表示查询field值为 大于v1 小于v2|
 
  ** 3） 特殊自定义条件查询
-|示例|作用 | 约束 
+|示例|作用 | 示例   |约束 
 |search_dsl|自定义查询语句|search_dsl=(field:value OR field2:value2)|原生lucene语法格式，仅支持solr,es数据源
  
  ** 4） 聚合查询
