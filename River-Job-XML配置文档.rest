@@ -105,21 +105,26 @@
 
 		</TransParam>
 
-<sql keyColumn="主键" incrementField="增量扫描比较字段" keyColumnType="主键类型" handler="定义job扫描处理器" seq="多表扫描分割">
+<sql 
+keyColumn="主键" 
+incrementField="增量扫描比较字段" 
+keyColumnType="主键类型" 
+handler="定义job扫描处理器" 
+seq="多表扫描分割序列号">
 
-</sql>
-
+</sql> 
 <pageSql>
 定义分页sql语句
 </pageSql>
 
-</configs>
+<messageSql>
+自定超参
+</messageSql> 
+</configs> 
+</dataflow> 
 
-</dataflow>
 
-
-<fields>
-
+<fields> 
 //定义管道数据流参数 
 <field 
 name="来源名称" 
@@ -131,8 +136,7 @@ indextype="数据类型"
 analyzer="分词器，（无则填写NOT_ANALYZED）" 
 paramname="存储名称"  
 paramtype="数据转置处理器" />
-
- </fields>
+</fields>
 
 
 <searchParams> 
