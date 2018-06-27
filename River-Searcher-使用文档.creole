@@ -16,14 +16,17 @@
 |field=value|完全匹配检索|字段index需要为true
 |field=v1_v2|范围查询，表示查询field值为 大于v1 小于v2，默认是包含上下界，如需调整需要在xml配置文件配置 | 字段必须存储数值且index需要为true
 
+
+===========注：以下所有参数属特殊格式定义，不是所有数据源都支持需要自行开发对应到flow控制到searcher.flow包下=============
+
  ** 3） 特殊自定义条件查询
 |示例|作用 | 示例   |约束 
 |search_dsl|自定义查询语句|search_dsl=(field:value OR field2:value2)|原生lucene语法格式，仅支持solr,es数据源
- 
+
  ** 4） 聚合查询
-facet与facet_ext特种参数  
+facet与facet_ext特种参数
 |参数字段|作用         |示例   |
-|facet |聚合参数，函数:返回名称:字段名|facet=term:agg_field:fieldname,sum:sum_fields_alias:field1
+|facet |聚合参数，函数:返回名称:字段名|facet=term:agg_field:fieldname,sum:sum_fields_alias:field1，可自定义传入(DEF(sort=id;size=0;...))
 |facet_ext |聚合扩展参数，size 返回的分组数，start起始位置 order 聚合排序字段|facet_ext=size:10,order:field desc 
  ** 5）查询中的特种参数
 |参数字段|作用         |示例   |
