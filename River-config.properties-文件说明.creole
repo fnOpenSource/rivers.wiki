@@ -9,9 +9,9 @@ instance1:1,instance2:3,instance3,...
 
 2 **Sql,Nosql and log Files** 
 ```xml
-nosql_flow=nosql_flow.xml
-sql_flow=sql_flow.xml
-log=log4j.properties
+pond=resource.xml
+instructions=instructions.xml
+log=log4j.properties 
 ```
 
 3 **Http Search Service and Http Read Service** 
@@ -39,6 +39,6 @@ pool_size=10           //线程池大小
 write_batch=false      //支持批量处理
 run_environment=online //当前环境标识
 
-#1 searcher service  2 writer service 4http reader service
+#1 searcher service  2 writer service 4http reader service 8 instruction service
 service_level=1 
 ```
