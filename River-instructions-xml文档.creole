@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sets>
+<instruction>
+	<id>instruction name</id>
+	<cron>0 1/2 * * * ?</cron> 
+	<code> 
+	instruction code
+	</code>
+</instruction>
+</sets>
