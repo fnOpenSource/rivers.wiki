@@ -7,7 +7,7 @@
 instance1:1,instance2:3,instance3,...
 ```
 
-2 **Sql,Nosql and log Files** 
+2 **resource and log Files** 
 ```xml
 pond=resource.xml
 instructions=instructions.xml
