@@ -133,9 +133,13 @@ router="true/false(路由配置)"
 indexed="是否索引(true/false)" 
 stored="是否存储(true/false)" 
 indextype="数据类型" 
+separator="数据分离器"
 analyzer="分词器，（无则填写NOT_ANALYZED）" 
 paramname="存储名称"  
 paramtype="数据转置处理器" />
+
+<field name="geodata" stored="false" indexed="true" indextype="geo_point" analyzer="NOT_ANALYZED" paramname="geo" paramtype="java.lang.String" separator="," />
+
 </fields>
 
 
