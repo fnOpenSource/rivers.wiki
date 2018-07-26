@@ -3,12 +3,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <sets>
 <instruction>
-	<id>instruction name</id>
+	<id>compare_price_moveFullPosition</id>
 	<cron>0 1/2 * * * ?</cron> 
 	<code> 
-	instruction code
+	Track.cpuPrepare->compare_price
+	TaskControl.moveFullPosition->1129918039,10,1    //start,day,ride 
+	Track.cpuFree
 	</code>
 </instruction>
 </sets>
-
 ```
