@@ -17,7 +17,7 @@
 
 			<param>
 
-				<name>writePoolShareAlias</name>
+				<name>writerPoolShareAlias</name>
 
 				<value>true/false(跨alias别名进行实例连接池共享)</value>
 
@@ -41,7 +41,7 @@
 
 			<param>
 
-				<name>readPoolShareAlias</name>
+				<name>readerPoolShareAlias</name>
 
 				<value>true/false(跨alias别名进行实例连接池共享)</value>
 
