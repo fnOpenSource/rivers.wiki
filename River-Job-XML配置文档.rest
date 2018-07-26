@@ -17,6 +17,14 @@
 
 			<param>
 
+				<name>writePoolShareAlias</name>
+
+				<value>true/false(跨alias别名进行实例连接池共享)</value>
+
+			</param>
+
+			<param>
+
 				<name>instanceName</name>
 
 				<value>实例名称（默认按任务建立对应实例）</value>
@@ -31,6 +39,14 @@
 
 			</param>
 
+			<param>
+
+				<name>readPoolShareAlias</name>
+
+				<value>true/false(跨alias别名进行实例连接池共享)</value>
+
+			</param>
+
                          <param>
 
 				<name>searcher</name>
@@ -38,6 +54,14 @@
 				<value>搜索数据位置(可选)</value>
 
 			</param> 
+
+			<param>
+
+				<name>searcherShareAlias</name>
+
+				<value>true/false(跨alias别名进行实例连接池共享)</value>
+
+			</param>
 
                         <param>
 
