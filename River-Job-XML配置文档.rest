@@ -19,7 +19,7 @@
 
 				<name>writerPoolShareAlias</name>
 
-				<value>true/false(跨alias别名进行实例连接池共享)</value>
+				<value>true/false(跨alias别名进行实例连接池共享，默认true)</value>
 
 			</param>
 
@@ -43,7 +43,7 @@
 
 				<name>readerPoolShareAlias</name>
 
-				<value>true/false(跨alias别名进行实例连接池共享)</value>
+				<value>true/false(跨alias别名进行实例连接池共享，默认false)</value>
 
 			</param>
 
@@ -59,7 +59,7 @@
 
 				<name>searcherShareAlias</name>
 
-				<value>true/false(跨alias别名进行实例连接池共享)</value>
+				<value>true/false(跨alias别名进行实例连接池共享，默认true)</value>
 
 			</param>
 
