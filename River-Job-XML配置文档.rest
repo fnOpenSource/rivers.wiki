@@ -27,10 +27,15 @@
 
 				<name>instanceName</name>
 
-				<value>实例名称（默认按任务建立对应实例）</value>
+				<value>实例名称（默认按任务建立对应实例，若是指定必须是排除_a/b名称部分的完整名称而非别名）</value>
 
 			</param>
+			<param>
 
+				<name>isMaster</name>
+				<value>true/false（默认都是非Master任务，Master是管理任务的任务）</value>
+
+			</param>
 			<param>
 
 				<name>dataFrom</name>
