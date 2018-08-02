@@ -25,7 +25,7 @@
 ** 注：以下所有参数属特殊定义，不是所有数据源都支持需要自行开发对应流控制实现部署到searcher.flow包下
 
  ** 3） 特殊自定义条件查询
-|示例|作用 | 示例   |约束 
+|参数字段|作用 | 示例   |约束 
 |search_dsl|自定义查询语句|search_dsl=(field:value OR field2:value2)|原生lucene语法格式，仅支持solr,es数据源
 
  ** 4） 聚合查询
