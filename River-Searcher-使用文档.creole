@@ -8,7 +8,7 @@
 |fl     |需要返回的字段|id,name|store=true字段|
  |count |返回条数|默认1| 1<=count<=2000|
  |start |起始位置|默认0| start>=0,start+count<=20000|
- |sort |排序| sort=field_asc 或者 sort=field_desc，多值sort=field1_desc,field2_desc，||
+ |sort |排序| sort=field_asc 或者 sort=field_desc，多值sort=field1_desc,field2_desc，|若是地理查询按距离排序取第一个点的距离来排序|
  |showquery|调试模式，进行分数和语句解释|true/false||
  
  ** 2）索引内容字段查询
