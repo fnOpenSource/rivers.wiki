@@ -3,13 +3,13 @@
 
 1 安装部署zookeeper用于存储job数据
 
-2 把storeZkDataTemplate数据上传到zookeeper 
+2 storeZkDataTemplate中配置好resource.xml(数据源连接信息)与instructions.xml的指令任务信息
 
-3 把zookeeper机器配置写入config.properties文件中，把storeZkDataTemplate存储的路径写入
+3 把storeZkDataTemplate数据上传到zookeeper 
 
-4 storeZkDataTemplate中配置好nosql_flow.xml与sql_flow.xml的数据源连接信息
+4 修改config.properties把zookeeper机器信息写入zkhost，把storeZkDataTemplate存储的路径写入zkConfigPath
 
-5 config.properties文件中instances配置实例，如test:1，test启动索引
+5 修改config.properties配置instances参数，如test:1，test实例，然后启动索引
 
 6 项目bulld出jar包，启动jar包 
 ----
