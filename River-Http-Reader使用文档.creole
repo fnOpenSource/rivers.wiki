@@ -20,6 +20,7 @@
 |code|实例安全验证码|encrypt(alias)|
 |instance  | 实例名称|product_info|
 |data|更新的数据|json数组，[{"id":"11"},{"id":"12"}]
+|type|更新的位置类型（全量/增量)|full/increment|
 
  ** 1.2 Http delete查询删除接口 
 |参数字段|作用         |示例   |
