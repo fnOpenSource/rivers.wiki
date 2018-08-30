@@ -38,8 +38,9 @@ zkConnectionTimeout=50000
 pool_size=10           //线程池大小
 write_batch=false      //支持批量处理
 run_environment=online //当前环境标识
-
+```
 6 **Node Config** 
+```xml
 #1 searcher service  2 writer service 4http reader service 8 instruction service
 service_level=1 
 node_type=master/slave/backup
