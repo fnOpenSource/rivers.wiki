@@ -2,7 +2,7 @@
 **River HTTP Read Data api**
 ----
 ----
- 默认地址  http://localhost:8081/alias
+ 默认地址  http://localhost:8081/alias?_router=xxx(路由参数)
 ----
  ** 1 Http更新接口 
 |参数字段|作用         |示例   |
