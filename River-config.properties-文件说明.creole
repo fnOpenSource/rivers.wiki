@@ -43,5 +43,5 @@ run_environment=online/beta //当前环境标识
 ```xml
 #1 searcher service + 2 writer service + 4 http reader service + 8 instruction service
 service_level=1 
-node_type=master/slave/backup
+node_type=master/slave/backup(自动接管故障机器事务，一旦恢复自动退出返回backup待机状态)
 ```
