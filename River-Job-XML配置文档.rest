@@ -112,7 +112,7 @@
 
 				<name>fullCron</name>
 
-				<value>全量表达式</value>
+				<value>全量表达式(0 5 23 2 1 ?)，默认（0 0 0 1 1 ? 2099）</value>
 
 			</param>
 
@@ -120,7 +120,7 @@
 
 				<name>deltaCron</name>
 
-				<value>增量表达式</value>
+				<value>增量表达式(0 1/5 * * * ?)</value>
 
 			</param>
 
