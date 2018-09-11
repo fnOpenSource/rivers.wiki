@@ -1,4 +1,4 @@
-## Rivers项目配置与部署流程
+## 1 Rivers项目配置与部署流程
 ----
 
 1 安装部署zookeeper用于存储job数据
@@ -15,7 +15,7 @@
 
 7 项目bulld出jar包，部署，通过启动start/stop等shell脚本启动/停止服务 
 ----
-## 安装注意
+## 2 安装注意
 ----
 8080 默认searcher服务端口
 
