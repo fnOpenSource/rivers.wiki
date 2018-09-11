@@ -1,4 +1,4 @@
-## Welcome to the rivers wiki!
+## Rivers项目配置与部署流程
 ----
 
 1 安装部署zookeeper用于存储job数据
