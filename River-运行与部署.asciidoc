@@ -7,7 +7,8 @@
 
 3 把InstanceTemplate.zip数据解压上传到zookeeper 
 
-4 修改config_example中的config.properties把zookeeper机器信息写入zkhost，以及把InstanceTemplate存储的路径写入zkConfigPath
+4 修改config_example中的config.properties把zookeeper机器信息写入zkhost，
+  以及把InstanceTemplate在zk中的存储路径写入zkConfigPath
 
 5 修改config.properties配置需要启动instances，如test:1，test实例，然后启动索引
 
