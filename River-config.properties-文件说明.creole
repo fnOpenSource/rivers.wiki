@@ -46,5 +46,4 @@ service_level=1
 **可选参数** 
 node_type=master/slave/backup(自动接管故障机器事务，一旦恢复自动退出返回backup待机状态)
 restart_shell=restart.sh(重启程序脚本位置)
-connection=close/Keep-Alive
 ```
