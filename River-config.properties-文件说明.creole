@@ -45,5 +45,7 @@ run_environment=online/beta //当前环境标识
 service_level=1 
 **可选参数** 
 node_type=master/slave/backup(自动接管故障机器事务，一旦恢复自动退出返回backup待机状态)
+monitor_ip=10.100.11.12,10.100.11.13(bakup模式时必须配置，设置监控的机器列表)
 restart_shell=restart.sh(重启程序脚本位置)
+
 ```
