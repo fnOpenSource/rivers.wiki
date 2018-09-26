@@ -122,15 +122,7 @@
 
 				<value>增量表达式(0 1/5 * * * ?)</value>
 
-			</param>
-
-                       <param>
-
-				<name>splitCron</name>
-
-				<value>索引自动分裂cron，开发中。。。</value>
-
-			</param>
+			</param> 
 
 		</TransParam>
 
