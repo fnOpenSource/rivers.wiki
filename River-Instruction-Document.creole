@@ -27,5 +27,5 @@
 3 ** 数据源指令** 
 ----
 |名称|参数说明  | 用途 | 约束
-|Pond.deleteByKey->instance,storeId,keyColumn |  实例名称,当前存储标识(a/b),主键字段  | 删除单条记录|
+|Pond.deleteByKey->storeId,keyColumn,keyVal |  当前存储标识(a/b),主键字段,主键值  | 删除单条记录|
 |Pond.optimizeInstance->mainName,storeId| mainName(实例名称且含来源库标识(如果有来源库标识）,当前存储标识(a/b) | 优化数据存储| 
