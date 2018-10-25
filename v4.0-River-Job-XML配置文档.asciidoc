@@ -125,7 +125,7 @@
 			</param> 
 
 		</TransParam>
-
+<readParam>
 <sql 
 keyColumn="主键" 
 incrementField="增量扫描比较字段" 
@@ -141,6 +141,7 @@ seq="多表扫描分割序列号">
 <messageSql>
 自定超参
 </messageSql> 
+</readParam>
 </configs> 
 </dataflow> 
 
