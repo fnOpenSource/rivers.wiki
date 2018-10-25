@@ -38,7 +38,7 @@
 			</param>
 			<param>
 
-				<name>dataFrom</name>
+				<name>readFrom</name>
 
 				<value>读取位置</value>
 
@@ -78,15 +78,15 @@
 
 			<param>
 
-				<name>dataFromhandler</name>
+				<name>readHandler</name>
 
-				<value>自定义dataFrom数据读取处理器</value>
+				<value>自定义readFrom数据读取处理器</value>
 
 			</param>
 
                          <param>
 
-				<name>writeTohandler</name>
+				<name>writeHandler</name>
 
 				<value>自定义writeTo数据写入处理器</value>
 
@@ -94,7 +94,7 @@
 
                          <param>
 
-				<name>searcherhandler</name>
+				<name>searcherHandler</name>
 
 				<value>自定义searcher数据处理器</value>
 
