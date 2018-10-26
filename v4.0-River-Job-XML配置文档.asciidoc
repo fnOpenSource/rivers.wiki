@@ -138,9 +138,7 @@ seq="多表扫描分割序列号">
 定义分页sql语句
 </pageSql>
 
-<messageSql>
-自定超参
-</messageSql> 
+ 
 </readParam>
 </configs> 
 </dataflow> 
