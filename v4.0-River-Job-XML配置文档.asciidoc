@@ -134,9 +134,9 @@ handler="定义job扫描处理器"
 seq="多表扫描分割序列号">
 
 </sql> 
-<pageSql>
-定义分页sql语句
-</pageSql>
+<pageScan>
+定义分页pageScan
+</pageScan>
 
  
 </readParam>
