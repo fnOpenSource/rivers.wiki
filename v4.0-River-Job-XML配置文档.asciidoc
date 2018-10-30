@@ -138,7 +138,7 @@ seq="多表扫描分割序列号">
 </ReadParam> 
 
 <ComputeParam>
-		<param>
+		       <param>
 				<name>features</name>
 				<value>特征字段</value>
 			</param>
@@ -148,12 +148,9 @@ seq="多表扫描分割序列号">
 			</param>
 </ComputeParam> 
 
-</dataflow> 
-
-
-<fields> 
-//定义管道数据流参数 
-<field 
+<WriteParam> 
+  <fields>
+   <field 
 name="来源名称" 
 handler="跨字段记录自定义处理器(com.feiniu.writerUnit.handler)" 
 router="true/false(路由配置)"  
@@ -166,14 +163,13 @@ paramname="存储名称，（不设置则默认为name值)"
 dsl="域额外信息，示例(k:v,k:v,...,k:v)"
 paramtype="域值转置处理器(com.feiniu.field.handler)" />
 
-<field name="geodata" stored="false" indexed="true" indextype="geo_point" analyzer="NOT_ANALYZED" paramname="geo" paramtype="java.lang.String" separator="," />
+   <field name="geodata" stored="false" indexed="true" indextype="geo_point" analyzer="NOT_ANALYZED" paramname="geo" paramtype="java.lang.String" separator="," />
+  </fields>
+</WriteParam>
 
-</fields>
 
-
-<searchParams> 
-//定义搜索参数默认值
-
+<SearchParam> 
+//定义搜索参数及默认值 
 <param> 
 <name>定义查询字段</name>
 <includeLower>是否包含下界(true/false)，用于范围查询字段</includeLower>
@@ -185,7 +181,8 @@ paramtype="域值转置处理器(com.feiniu.field.handler)" />
 <param>
 ...
 </param>
-</searchParams>
+</SearchParam>
+</dataflow>  
 
 </config> 
 ```
