@@ -146,6 +146,14 @@ seq="多表扫描分割序列号">
 				<name>value</name>
 				<value>值字段</value>
 			</param>
+                        <param>
+				<name>algorithm</name>
+				<value>LogisticRegression(算法名称)</value>
+			</param>
+			<param>
+				<name>modelFrom</name>
+				<value>模型加载位置</value>
+			</param>
 </ComputeParam> 
 
 <WriteParam> 
