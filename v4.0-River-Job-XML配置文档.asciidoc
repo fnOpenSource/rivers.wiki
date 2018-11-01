@@ -41,7 +41,10 @@
 				<value>读取位置</value>
 
 			</param>
-
+                        <param>
+				<name>modelFrom</name>
+				<value>robot</value>
+			</param>
 			<param>
 
 				<name>readerPoolShareAlias</name>
@@ -149,11 +152,7 @@ seq="多表扫描分割序列号">
                         <param>
 				<name>algorithm</name>
 				<value>LogisticRegression(算法名称)</value>
-			</param>
-			<param>
-				<name>modelFrom</name>
-				<value>模型加载位置</value>
-			</param>
+			</param> 
 </ComputeParam> 
 
 <WriteParam> 
