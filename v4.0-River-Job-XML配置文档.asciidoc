@@ -147,12 +147,26 @@ seq="多表扫描分割序列号">
 			</param>
 			<param>
 				<name>value</name>
-				<value>值字段</value>
+				<value>预测字段</value>
 			</param>
                         <param>
 				<name>algorithm</name>
 				<value>LogisticRegression(算法名称)</value>
 			</param> 
+                        <param>
+				<name>learn_rate</name>
+				<value>0.5(学习率)</value>
+			</param> 
+			<param>
+				<name>threshold</name>
+				<value>0.001(收敛值)</value>
+			</param>
+			<stage>//定义各个阶段处理方法
+				<param>
+					<name>preprocessing</name>
+					<value>预处理函数</value>
+				</param> 
+			</stage>
 </ComputeParam> 
 
 <WriteParam> 
