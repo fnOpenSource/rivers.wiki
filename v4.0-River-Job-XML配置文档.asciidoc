@@ -36,6 +36,13 @@
 			</param>
 			<param>
 
+				<name>readPageSize</name>
+
+				<value>读取每页数据量(10000)</value>
+
+			</param>
+			<param>
+
 				<name>readFrom</name>
 
 				<value>读取位置</value>
