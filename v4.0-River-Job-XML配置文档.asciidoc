@@ -80,7 +80,7 @@
 
 				<name>writeType</name>
 
-				<value>数据写入方式(full or increment)</value>
+				<value>数据写入方式,覆盖或更新(full or increment)</value>
 
 			</param>
 
@@ -176,7 +176,15 @@ seq="多表扫描分割序列号">
 			</stage>
 </ComputeParam> 
 
-<WriteParam> 
+<WriteParam>
+   <param>
+	<name>writeKey</name>
+	<value>依赖键</value>
+   </param>
+   <param>
+	<name>keyType</name>
+	<value>类型(scan/unique)</value>
+   </param>
   <fields>
    <field 
 name="来源名称" 
