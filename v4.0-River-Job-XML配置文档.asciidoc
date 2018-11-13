@@ -52,6 +52,10 @@
 				<name>modelFrom</name>
 				<value>robot</value>
 			</param>
+                        <param>
+                             <name>writeMechanism</name>
+                             <value>ab/time(写机制，开发中...)</value>
+                        </param>
 			<param>
 
 				<name>readerPoolShareAlias</name>
