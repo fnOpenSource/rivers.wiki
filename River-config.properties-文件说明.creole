@@ -3,7 +3,7 @@
 |参数字段|作用         |示例   |
 |instances|配置结点管理的实例(当前版本非自动化)|instance1,instance2|
 ```xml
-#:1 do index 2 do rabitmq 4 do kafka ...
+#:1 do index 
 instance1:1,instance2:3,instance3,...
 ```
 
