@@ -54,7 +54,11 @@
 			</param>
                         <param>
                              <name>writeMechanism</name>
-                             <value>ab/time(写机制，开发中...)</value>
+                             <value>写机制(ab/time)</value>
+                        </param>
+                        <param>
+                             <name>multiThread</name>
+                             <value>启用多线程(true/false,默认false)</value>
                         </param>
 			<param>
 
