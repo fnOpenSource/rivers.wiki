@@ -1,7 +1,7 @@
 ## 1 Rivers项目配置与部署流程
 ----
 
-1 安装部署zookeeper用于存储job数据
+1 安装部署zookeeper 
 
 2 storeZkDataTemplate中配置好resource.xml(数据源连接信息)与instructions.xml的指令任务信息
 
@@ -14,7 +14,7 @@
 
 6 修改config/configPath.properties，修改config.path指向config_example目录位置
 
-7 项目bulld出jar包，部署，通过启动start/stop等shell脚本启动/停止服务 
+7 下载jar包，部署，通过启动start/stop等shell脚本启动/停止服务 
 ----
 ## 2 安装注意
 ----
