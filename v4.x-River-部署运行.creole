@@ -1,4 +1,4 @@
-## 1 Rivers项目配置与部署流程
+ ** 1 Rivers项目配置与部署流程**
 ----
 
 1 安装部署zookeeper，并创建“/rivers”目录
@@ -16,19 +16,10 @@
 
 注意：start.sh脚本中的-Dconfig参数为config_example的地址"/opt/config_example"
 ----
-## 2 安装注意
+ **2 安装注意 **
 ----
-8080 默认searcher服务端口
-
-----
-----
-8081 默认http writer服务端口
-
-----
-----
-8617 系统管理端口
-
-----
-----
+8080 默认searcher服务端口 
+8081 默认http writer服务端口 
+8617 系统管理端口 
 8618-8619 系统预留端口，用于集群通信
 ----
