@@ -1,17 +1,18 @@
 ## 1 Rivers项目配置与部署流程
 ----
 
-1 安装部署zookeeper 
+1 安装部署zookeeper，并创建“/rivers”目录
 
-2 解压出storeZkDataTemplate，然后配置好resource.xml(数据源连接信息)与instructions.xml的指令任务信息
+2 解压InstanceTemplate.zip，然后配置好resource.xml(数据源连接信息)与instructions.xml的指令任务信息
+  把所有文件上传到zookeeper的“/rivers”目录下
+(如果使用river manager项目可以省略该步骤)
 
-3 把InstanceTemplate.zip模板解压上传到zookeeper 
-
-4 修改config_example中的config.properties把zookeeper机器信息写入zkhost 
-
-5 修改config.properties配置需要启动instances，如test实例则"instances=test:1" 
+3 解压config_example，修改config.properties文件zkhost参数为zookeepr服务器地址，
+配置需要启动instances，如test实例则"instances=test:1" 
  
-6 下载jar包，部署，修改start.sh脚本中的-Dconfig参数执行配置目录，运行 "sh start.sh" 
+4 下载jar包，部署，修改start.sh脚本中的-Dconfig参数为config_example的地址"/opt/config_example"
+
+5 运行 "sh start.sh" 
 ----
 ## 2 安装注意
 ----
