@@ -1,0 +1,34 @@
+## 1 Rivers项目配置与部署流程
+----
+
+1 安装部署zookeeper 
+
+2 storeZkDataTemplate中配置好resource.xml(数据源连接信息)与instructions.xml的指令任务信息
+
+3 把InstanceTemplate.zip数据解压上传到zookeeper 
+
+4 修改config_example中的config.properties把zookeeper机器信息写入zkhost，
+  以及把InstanceTemplate在zk中的存储路径写入zkConfigPath
+
+5 修改config.properties配置需要启动instances，如test:1，test实例，然后启动索引
+
+6 修改config/configPath.properties，修改config.path指向config_example目录位置
+
+7 下载jar包，部署，通过启动start/stop等shell脚本启动/停止服务 
+----
+## 2 安装注意
+----
+8080 默认searcher服务端口
+
+----
+----
+8081 默认http writer服务端口
+
+----
+----
+8617 系统管理端口
+
+----
+----
+8618-8619 系统预留端口，用于集群通信
+----
