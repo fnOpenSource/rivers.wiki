@@ -14,7 +14,7 @@
 
 5 运行 "sh start.sh" 
 
-注意：start.sh脚本中的-Dconfig参数为config_example的地址"/opt/config_example"
+注意：start.sh脚本中的-Dconfig参数为config_example的地址"/opt/config_example",windows系统配置"-Dconfig=file:/D:/_data/config"
 ----
  **2 安装注意 **
 ----
