@@ -31,7 +31,7 @@
 			<param>
 
 				<name>isMaster</name>
-				<value>true/false（默认都是非Master任务，Master是管理任务的任务，用于解决多Task单实例同步问题）</value>
+				<value>true/false（默认都是非Master任务，Master是管理任务的任务，用于解决多Task单实例同步问题，需要nextJob参数配合）</value>
 
 			</param>
 			<param>
