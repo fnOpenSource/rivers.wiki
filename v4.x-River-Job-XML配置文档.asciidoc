@@ -1,39 +1,37 @@
 ```Xml
 <config> 
-
 <dataflow alias="实例别名,多实例聚合查询">
 //定义管道参数  
 		<TransParam>
-
+                        <!--- pipe parameters -->
+                        <param>
+				<name>nextJob</name>
+				<value>自定义关联job，结束后自动启动该job(例：instance1,instance2)/value>
+			</param>
 			<param>
-
+				<name>fullCron</name>
+				<value>全量表达式(0 5 23 2 1 ?)，默认（0 0 0 1 1 ? 2099）</value>
+			</param>
+			<param>
+				<name>deltaCron</name>
+				<value>增量表达式(0 1/5 * * * ?)</value>
+			</param> 
+			<param>
 				<name>writeTo</name>
-
-				<value>存储位置</value>
-
+				<value>写入位置</value>
 			</param>
-
 			<param>
-
-				<name>writerPoolShareAlias</name>
-
-				<value>true/false(跨alias别名进行实例连接池共享，默认true)</value>
-
-			</param>
-
-			<param>
-
 				<name>instanceName</name>
-
-				<value>实例名称（默认按任务建立对应实例，若是指定必须是排除_a/b名称部分的完整名称而非别名）</value>
-
+				<value>实例名称，可用于控制多管道数据流入同端</value>
+                                <!--- 默认按项目名建立对应实例，若指定须是真实实例名而非别名 -->
 			</param>
 			<param>
-
 				<name>isMaster</name>
-				<value>true/false（默认都是非Master任务，Master是管理任务的任务，用于解决多Task单实例同步问题，需要nextJob参数配合）</value>
-
+				<value>[true|false] 默认false</value>
+               <!--- Master是管理任务的任务，用于解决多管道流入同端实现流末端同步控制，需要nextJob参数配合才能实现该功能-->
 			</param>
+
+                       <!--- pipe start parameters -->
 			<param>
 
 				<name>readPageSize</name>
@@ -49,113 +47,80 @@
 
 			</param>
                         <param>
+				<name>readerPoolShareAlias</name>
+				<value>true/false(跨alias别名进行实例连接池共享，默认false)</value>
+			</param>
+			<param>
+				<name>readHandler</name>
+				<value>自定义readFrom数据读取处理器</value>
+			</param> 
+
+                       <!--- pipe end parameters -->
+                       <param>
+                             <name>writeMechanism</name>
+                             <value>写机制(ab/time)</value>
+                       </param>
+                       <param>
+				<name>writeType</name>
+				<value>[full|increment],控制单条记录写入方式,覆盖或(增量)更新</value>
+		       </param>
+                       <param>
+				<name>writerPoolShareAlias</name>
+				<value>true/false(跨alias别名进行实例连接池共享，默认true)</value>
+			</param>
+                       <param>
+				<name>writeHandler</name>
+				<value>自定义writeTo数据写入处理器</value>
+			</param>
+                        <param>
+                             <name>multiThread</name>
+                             <value>[true|false] 默认false,不启用多线程</value>
+                        </param>
+			
+                        <!--- pipe compute service parameters -->
+                        <param>
 				<name>modelFrom</name>
 				<value>robot</value>
 			</param>
-                        <param>
-                             <name>writeMechanism</name>
-                             <value>写机制(ab/time)</value>
-                        </param>
-                        <param>
-                             <name>multiThread</name>
-                             <value>启用多线程(true/false,默认false)</value>
-                        </param>
-			<param>
-
-				<name>readerPoolShareAlias</name>
-
-				<value>true/false(跨alias别名进行实例连接池共享，默认false)</value>
-
-			</param>
-
+                        <!--- pipe search service parameters -->
                          <param>
-
 				<name>searchFrom</name>
-
 				<value>搜索数据位置(可选)</value>
-
-			</param> 
-
+			</param>  
 			<param>
-
 				<name>searcherShareAlias</name>
-
-				<value>true/false(跨alias别名进行实例连接池共享，默认true)</value>
-
+				<value>[true|false] (跨alias别名进行实例连接池共享，默认true)</value>
 			</param>
-
                         <param>
-
-				<name>writeType</name>
-
-				<value>数据写入方式,覆盖或更新(full or increment)</value>
-
-			</param>
-
-			<param>
-
-				<name>readHandler</name>
-
-				<value>自定义readFrom数据读取处理器</value>
-
-			</param>
-
-                         <param>
-
-				<name>writeHandler</name>
-
-				<value>自定义writeTo数据写入处理器</value>
-
-			</param>
-
-                         <param>
-
 				<name>searcherHandler</name>
-
 				<value>自定义searcher数据处理器</value>
-
-			</param>
-
-                        <param>
-
-				<name>nextJob</name>
-
-				<value>自定义关联job，结束后自动启动该job(例：instance1,instance2)/value>
-
-			</param>
-
-			<param>
-
-				<name>fullCron</name>
-
-				<value>全量表达式(0 5 23 2 1 ?)，默认（0 0 0 1 1 ? 2099）</value>
-
-			</param>
-
-			<param>
-
-				<name>deltaCron</name>
-
-				<value>增量表达式(0 1/5 * * * ?)</value>
-
-			</param> 
-
+			</param>  
 		</TransParam>
-<ReadParam>
-<sql 
-keyColumn="主键" 
-incrementField="增量扫描比较字段" 
-keyColumnType="主键类型" 
-handler="定义job扫描处理器" 
-seq="多表扫描分割序列号">
 
-</sql> 
-<pageScan>
-定义分页pageScan
-</pageScan> 
-</ReadParam> 
+                <ReadParam>   
+                        <param>
+				<name>keyField</name>
+				<value>id</value>
+			</param>
+			<param>
+				<name>scanField</name>
+				<value>update_time</value>
+			</param>
+			<param>
+				<name>dataScanDSL</name>
+				<value>example:<![CDATA[ sql ]]>...</value>
+			</param>
+			<param>
+				<name>pageScanDSL</name>
+				<value>定义分页pageScan，其分页依据为scanField中定义的字段的值</value>
+			</param>
+             </ReadParam> 
 
-<ComputeParam>
+             <ComputeParam> 
+                       <param>
+				<name>computeModel</name>
+				<value>[flow|batch]</value>
+			</param>
 		       <param>
 				<name>features</name>
 				<value>特征字段</value>
