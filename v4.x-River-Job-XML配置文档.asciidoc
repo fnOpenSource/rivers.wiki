@@ -3,7 +3,7 @@
 <!--- pipe configure -->
 <dataflow alias="实例别名,多实例聚合查询"> 
 		<TransParam>
-                        <!--- pipe parameters -->
+                        <!--- pipe control parameters -->
                         <param>
 				<name>nextJob</name>
 				<value>自定义关联job，结束后自动启动该job(例：instance1,instance2)/value>
